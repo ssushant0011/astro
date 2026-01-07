@@ -9,7 +9,7 @@
     "@astrojs/svelte": "workspace:*",
     "@astrojs/vue": "workspace:*",
     "astro": "workspace:*",
-    "preact": "^10.26.4",
+    "preact": "^10.26.10",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "solid-js": "^1.9.5",
