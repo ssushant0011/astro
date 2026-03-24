@@ -6,6 +6,6 @@
     "@astrojs/cloudflare": "workspace:*",
     "@astrojs/svelte": "^7.0.13",
     "astro": "workspace:*",
-    "svelte": "^5.28.2"
+    "svelte": "^5.53.5"
   }
 }

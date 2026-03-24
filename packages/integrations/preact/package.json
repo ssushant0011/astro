@@ -38,12 +38,12 @@
     "@preact/preset-vite": "^2.10.1",
     "@preact/signals": "^2.0.4",
     "preact-render-to-string": "^6.5.13",
-    "vite": "^6.3.5"
+    "vite": "^6.4.1"
   },
   "devDependencies": {
     "astro": "workspace:*",
     "astro-scripts": "workspace:*",
-    "preact": "^10.26.6"
+    "preact": "^10.26.10"
   },
   "peerDependencies": {
     "preact": "^10.6.5"
